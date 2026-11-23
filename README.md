@@ -7,7 +7,7 @@
   <h1>Hi, I'm <strong>aegis</strong></h1>
   <h3>also known as <code>MrSpy00</code></h3>
 
-  <p><strong>Cybersecurity Student & Enthusiast • Software Developer • Community Leader</strong></p>
+  <p><strong>Systems &amp; Security Software Developer • Reverse Engineering • Open-Source Contributor</strong></p>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=MrSpy00&label=Profile%20views&color=710193&style=flat" alt="Profile views" />
@@ -19,12 +19,26 @@
 
 ### About Me
 
-I build software across desktop systems, mobile apps, and security tooling, and I run the **CodexCore** university cybersecurity and software community. Most of my time goes into reverse engineering protocols/APIs, Linux setups, and shipping practical open-source tools.
+I build low-latency desktop systems, security tooling, and cross-platform apps, and I lead the **CodexCore** university cybersecurity and software community. Most of my work focuses on protocol/hardware reverse engineering, systems programming (Rust / C++20), and contributing upstream fixes to open-source infrastructure.
 
-- **Current focus:** [aegisDisplay](https://github.com/MrSpy00/aegisDisplay) (C++20 / DirectX / NVENC virtual monitor), [veilanon](https://github.com/MrSpy00/veilanon) (Tauri 2 / Rust / OpenMLS E2EE chat), and [EverythingHub](https://github.com/MrSpy00/everythinghub) (Next.js 16 / React 19 utilities)
-- **Hardware & protocol work:** [QCYbutMOD](https://github.com/MrSpy00/QCYbutMOD) (BLE reverse engineering), [mrSpyCC](https://github.com/MrSpy00/mrSpyCC) (ITE8291 HID RGB protocol), [ReverseSpotify](https://github.com/MrSpy00/ReverseSpotify) (React Fiber runtime bridge)
+- **Flagship builds:** [aegisDisplay](https://github.com/MrSpy00/aegisDisplay) (C++20 / DirectX / NVENC virtual monitor), [veilanon](https://github.com/MrSpy00/veilanon) (Tauri 2 / Rust / OpenMLS E2EE chat), and [EverythingHub](https://github.com/MrSpy00/everythinghub) (Next.js 16 / React 19 utilities)
+- **Hardware & protocol RE:** [QCYbutMOD](https://github.com/MrSpy00/QCYbutMOD) (BLE reverse engineering), [mrSpyCC](https://github.com/MrSpy00/mrSpyCC) (ITE8291 HID RGB protocol, `winget`), [ReverseSpotify](https://github.com/MrSpy00/ReverseSpotify) (React Fiber runtime bridge)
 - **Contact:** [aegissoft0@gmail.com](mailto:aegissoft0@gmail.com)
 - **Portfolio & technical notes:** [aegissoft.com.tr](https://www.aegissoft.com.tr/)
+
+---
+
+### Selected Open-Source Contributions
+
+| Ecosystem | Project | Focus | PRs |
+|---|---|---|---|
+| Rust / CLI | `astral-sh/uv` | Python installation symlink canonicalization | [#23372](https://github.com/astral-sh/uv/pull/23372) |
+| Rust / Regex | `BurntSushi/ripgrep` | `globset` non-ASCII character class support | [#3634](https://github.com/BurntSushi/ripgrep/pull/3634) |
+| Cryptography | `openmls/openmls` | RFC 9420 MLS extension, leaf index & key validation | [#2344](https://github.com/openmls/openmls/pull/2344), [#2345](https://github.com/openmls/openmls/pull/2345), [#2346](https://github.com/openmls/openmls/pull/2346) |
+| Desktop | `tauri-apps/plugins-workspace` | `window-state` lock contention & Android notification fixes | [#3798](https://github.com/tauri-apps/plugins-workspace/pull/3798), [#3799](https://github.com/tauri-apps/plugins-workspace/pull/3799) |
+| Reverse Eng. | `WerWolv/PatternLanguage` | `PatternPadding::getRawBytes()` & `PaddingHash` | [#268](https://github.com/WerWolv/PatternLanguage/pull/268) |
+| Mobile / BLE | `NordicSemiconductor/Android-BLE-Library` | Single-executor reuse & thread leak fix | [#659](https://github.com/NordicSemiconductor/Android-BLE-Library/pull/659) |
+| Windows | `ramensoftware/windhawk-mods` | `aegis-capsule` & `taskbar-audio-media-suite` | [#7831](https://github.com/ramensoftware/windhawk-mods/pull/7831), [#7833](https://github.com/ramensoftware/windhawk-mods/pull/7833) |
 
 ---
 
