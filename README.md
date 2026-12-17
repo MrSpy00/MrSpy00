@@ -50,10 +50,10 @@ Curious about how systems work under the hood — exploring cybersecurity, rever
 <p><img src="./assets/heading-stats.svg" alt="GitHub Stats" width="260"/></p>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrSpy00&theme=github_dark" alt="MrSpy00 Profile Summary" width="700"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrSpy00&theme=radical" alt="MrSpy00 Profile Summary" width="700"/>
   <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrSpy00&theme=github_dark" alt="MrSpy00 GitHub Stats" width="345"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MrSpy00&theme=github_dark" alt="MrSpy00 Top Languages by Commit" width="345"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrSpy00&theme=radical" alt="MrSpy00 GitHub Stats" width="345"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MrSpy00&theme=radical" alt="MrSpy00 Top Languages by Commit" width="345"/>
 </div>
 
 <div align="center">
