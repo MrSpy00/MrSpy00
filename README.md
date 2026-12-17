@@ -7,11 +7,7 @@
   <h1>Hi, I'm <strong>aegis</strong></h1>
   <h3>also known as <code>MrSpy</code></h3>
 
-  <p><strong>Cybersecurity &amp; Reverse Engineering Enthusiast • Software Developer • Open-Source Contributor</strong></p>
-
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=MrSpy00&label=Profile%20views&color=710193&style=flat" alt="Profile views" />
-  </p>
+  <p><strong>Cybersecurity &amp; Reverse Engineering Enthusiast • Systems Tinkerer • Open-Source Contributor</strong></p>
 
 </div>
 
@@ -19,7 +15,7 @@
 
 ### About Me
 
-Curious about how systems work under the hood — exploring cybersecurity, reverse engineering, and practical software development across desktop, web, and hardware-adjacent projects. Always researching, experimenting, and contributing to open-source along the way.
+Curious about how systems work under the hood — exploring cybersecurity, reverse engineering, and building practical tools across desktop, web, and hardware-adjacent projects. Always researching, experimenting, and contributing to open-source along the way.
 
 - **Contact:** [aegissoft0@gmail.com](mailto:aegissoft0@gmail.com)
 - **Portfolio & technical notes:** [aegissoft.com.tr](https://www.aegissoft.com.tr/)
