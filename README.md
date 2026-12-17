@@ -32,13 +32,21 @@ I build low-latency desktop systems, security tooling, and cross-platform apps, 
 
 | Ecosystem | Project | Focus | PRs |
 |---|---|---|---|
-| Rust / CLI | `astral-sh/uv` | Python installation symlink canonicalization | [#23372](https://github.com/astral-sh/uv/pull/23372) |
-| Rust / Regex | `BurntSushi/ripgrep` | `globset` non-ASCII character class support | [#3634](https://github.com/BurntSushi/ripgrep/pull/3634) |
 | Cryptography | `openmls/openmls` | RFC 9420 MLS extension, leaf index & key validation | [#2344](https://github.com/openmls/openmls/pull/2344), [#2345](https://github.com/openmls/openmls/pull/2345), [#2346](https://github.com/openmls/openmls/pull/2346) |
 | Desktop | `tauri-apps/plugins-workspace` | `window-state` lock contention & Android notification fixes | [#3798](https://github.com/tauri-apps/plugins-workspace/pull/3798), [#3799](https://github.com/tauri-apps/plugins-workspace/pull/3799) |
+| Desktop / WinUI | `files-community/Files` | Skip redundant title-bar drag recalculation on move | [#19168](https://github.com/files-community/Files/pull/19168) |
+| Rust / Docs | `rust-lang/docs.rs` | Empty-file notice in source browser | [#3785](https://github.com/rust-lang/docs.rs/pull/3785) |
+| Rust / CLI | `astral-sh/uv` | Python installation symlink canonicalization | [#23372](https://github.com/astral-sh/uv/pull/23372) |
+| Rust / Regex | `BurntSushi/ripgrep` | `globset` non-ASCII character class support | [#3634](https://github.com/BurntSushi/ripgrep/pull/3634) |
+| Security / OSINT | `laramies/theHarvester` | Per-target validation in `ScheduleDispatcher` | [#2681](https://github.com/laramies/theHarvester/pull/2681) |
+| Web / Docs | `sveltejs/svelte` | `defaultValue` & `defaultChecked` binding documentation | [#19387](https://github.com/sveltejs/svelte/pull/19387) |
+| Web / Desktop | `spicetify/marketplace` | Palette lightness sorting & WCAG contrast enforcement | [#1305](https://github.com/spicetify/marketplace/pull/1305) |
+| Flutter / Win32 | `Baseflow/flutter-permission-handler` | Windows microphone status via `AppCapability` | [#1589](https://github.com/Baseflow/flutter-permission-handler/pull/1589) |
+| Embedded / ESP32 | `BruceDevices/firmware` | nRF24 preset pin safety & Ninebot BLE Esc navigation | [#3172](https://github.com/BruceDevices/firmware/pull/3172), [#3181](https://github.com/BruceDevices/firmware/pull/3181) |
 | Reverse Eng. | `WerWolv/PatternLanguage` | `PatternPadding::getRawBytes()` & `PaddingHash` | [#268](https://github.com/WerWolv/PatternLanguage/pull/268) |
 | Mobile / BLE | `NordicSemiconductor/Android-BLE-Library` | Single-executor reuse & thread leak fix | [#659](https://github.com/NordicSemiconductor/Android-BLE-Library/pull/659) |
-| Windows | `ramensoftware/windhawk-mods` | `aegis-capsule` & `taskbar-audio-media-suite` | [#7831](https://github.com/ramensoftware/windhawk-mods/pull/7831), [#7833](https://github.com/ramensoftware/windhawk-mods/pull/7833) |
+| Windows | `devcode90/Dynamic-Island-for-Windows` | Aspect-fill center-crop for non-square album art | [#203](https://github.com/devcode90/Dynamic-Island-for-Windows/pull/203) |
+| Windows | `ramensoftware/windhawk-mods` | `aegis-capsule` Direct2D & WASAPI Dynamic Island mod | [#7831](https://github.com/ramensoftware/windhawk-mods/pull/7831) |
 
 ---
 
