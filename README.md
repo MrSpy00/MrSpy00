@@ -7,7 +7,7 @@
   <h1>Hi, I'm <strong>aegis</strong></h1>
   <h3>also known as <code>MrSpy</code></h3>
 
-  <p><strong>Cybersecurity &amp; Reverse Engineering Enthusiast • Systems Tinkerer • Open-Source Contributor</strong></p>
+  <p><strong>Cybersecurity, Reverse Engineering &amp; Software Development Enthusiast</strong></p>
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ### About Me
 
-Curious about how systems work under the hood — exploring cybersecurity, reverse engineering, and building practical tools across desktop, web, and hardware-adjacent projects. Always researching, experimenting, and contributing to open-source along the way.
+Curious about how systems work under the hood — exploring cybersecurity, reverse engineering, and software development. Always researching, experimenting, and contributing to open-source along the way.
 
 - **Contact:** [aegissoft0@gmail.com](mailto:aegissoft0@gmail.com)
 - **Portfolio & technical notes:** [aegissoft.com.tr](https://www.aegissoft.com.tr/)
@@ -58,7 +58,7 @@ Curious about how systems work under the hood — exploring cybersecurity, rever
 
 <div align="center">
   <br>
-  <strong>Open to open-source collaborations, security research discussions, and building useful tools.</strong>
+  <strong>Open to open-source collaborations and security research discussions.</strong>
   <br><br>
   <a href="https://buymeacoffee.com/aegissoft">
     <img src="https://img.shields.io/badge/Support%20my%20work-Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/>
