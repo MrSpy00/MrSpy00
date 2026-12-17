@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://coolreadme.xyz/api/hacker?user=MrSpy00&status=aegisSoft&accent=%2300FF88" alt="aegisSoft" width="100%"/>
+  <img src="./assets/banner-v1-matrix.svg" alt="MrSpy00 — aegisSoft" width="100%"/>
 
   <br><br>
 
